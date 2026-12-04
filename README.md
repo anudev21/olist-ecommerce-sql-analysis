@@ -26,7 +26,6 @@ A SQL project built on the Olist Brazilian e-commerce dataset: about 100k orders
 ## Data quality notes
 - 610  products have no category and are labelled `unknown` in category analysis (COALESCE), not removed, because they still have sales.
 - 13 products belonged to 2 categories missing from the translation table (`pc_gamer`, `portateis_cozinha_e_preparadores_de_alimentos`). Fixed by adding the two missing rows.
-- [x] orders have no customer delivery date; these belong to non-delivered statuses [and a few delivered orders], so delivery metrics exclude them.
 - `customer_id` is generated per order, so customers are counted with `customer_unique_id`.
 
 ## Repository structure
