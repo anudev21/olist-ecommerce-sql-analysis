@@ -44,7 +44,6 @@ olist-ecommerce-sql-analysis/
 └── scripts/
     ├── 01_setup_and_cleaning.sql
     └── 02_analysis.sql
-
 ```
 
 ## Progress
