@@ -34,16 +34,17 @@ A SQL project built on the Olist Brazilian e-commerce dataset: about 100k orders
 olist-ecommerce-sql-analysis/
 ├── README.md
 ├── dataset/
-│   └── README.md          
-order
+│   └── README.md
+├── image/
+│    ├── ER_diagram.png
+│    └── schema.png     
 ├── questions/
 │   ├── phase0_and_easy.pdf
 │   └── intermediate.pdf
-├── scripts/
-│   ├── 01_setup_and_cleaning.sql
-│   └── 02_analysis.sql
-└── images/
-    └── er_diagram.png
+└── scripts/
+    ├── 01_setup_and_cleaning.sql
+    └── 02_analysis.sql
+
 ```
 
 ## Progress
